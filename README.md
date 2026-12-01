@@ -11,8 +11,6 @@ PR status as of December 1, 2026.
 
 | Project / Area | Status | Feature |
 | --- | --- | --- |
-| LMDeploy · KV cache | 🟣 Merged | [#5197 Expose Mooncake cache loads and transfer failures in Prometheus](https://github.com/InternLM/lmdeploy/pull/5197) |
-| XTuner · RL rollout | 🟣 Merged | [#2335 Configure LMDeploy’s SSM prefix cache from XTuner](https://github.com/InternLM/xtuner/pull/2335) |
 | XTuner & LMDeploy · GLM-5.3-Flash KPool | 🟣 Merged | [XTuner #2307 Select FP8 or BF16 KPool during training](https://github.com/InternLM/xtuner/pull/2307) · [LMDeploy #5115 Select BF16 KPool during rollout](https://github.com/InternLM/lmdeploy/pull/5115) |
 | LMDeploy · GLM-5.3-Flash | 🟣 Merged | [#4968 Run GLM-5.3-Flash with the PyTorch backend](https://github.com/InternLM/lmdeploy/pull/4968) · [#5045 Enable an FP8 MLA cache](https://github.com/InternLM/lmdeploy/pull/5045) |
 | LMDeploy · Kimi-K2.6 | 🟣 Merged | [#4846 Run Kimi-K2.6 with the PyTorch backend](https://github.com/InternLM/lmdeploy/pull/4846) |
