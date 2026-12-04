@@ -1,7 +1,6 @@
 ## Hi, I’m qescccczmr.
 
 I optimize GPU kernels and distributed inference for mixture-of-experts models.
-I also work on aligning GLM-5.3-Flash training in XTuner with rollouts served by LMDeploy.
 
 ![GitHub Stats](./profile/stats.svg)
 
